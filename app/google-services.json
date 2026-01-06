@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "666365160646",
+    "project_id": "hugyourmug-01234",
+    "storage_bucket": "hugyourmug-01234.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:666365160646:android:a67990fc120b5ffd22fbc7",
+        "android_client_info": {
+          "package_name": "com.example.hugyourmug"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9JR-mI7gqmfcOJL3J76qz6uVg2fM6Rfk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
